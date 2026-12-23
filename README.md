@@ -1,9 +1,23 @@
-# Hi there, my name is Brooke 👋
+# Hi, I'm Brooke Lambert
 
-- 🔭 I’m currently working on completing my degree in Computer Science and getting better with coding.
-- 🌱 I’m currently learning Distributed Systems, Software Engineering/Development, and Risk Management.
-- 👯 I’m looking to collaborate on anything and everything. I love learning new things.
-- 🤔 I’m looking for help with anything and everything because I believe everyone has something I can learn from.
-- 💬 Ask me about anything and everything. If I don’t know, I’ll find out.
-- 📫 How to reach me: BrookeLam6ert@yahoo.com
-- ⚡ Fun fact: I was once a mechanic (91B) in the Army. I enjoy trying and experiencing new things, and I’m a fan of anything within the realm of self-improvement across all 9 dimensions of wellness. My most prized possession is my dog Dexter.
+I'm a Computer Science senior at the University of Arkansas at Little Rock, graduating in May 2027. I'm also an Army National Guard veteran and former Verizon solution specialist.
+
+I'm especially interested in data engineering, databases, and backend development. SQL is my strongest language; I'm continuing to build my skills in Python and distributed systems.
+
+## Selected projects
+
+| Project | What I worked on |
+| --- | --- |
+| [FitTrackDB](https://github.com/brooke006/Database-Project) | Individual database project using MySQL, Python/Flask and Java to organize health and fitness records. |
+| [AntSearch](https://github.com/brooke006/AntSearch) | Distributed computing team project for exoplanet searches. I contributed documentation and presented scheduling algorithms and baseline comparisons. |
+| [Mental Health Check-In](https://github.com/brooke006/Computernetworks) | Computer networks team project with a Flask server, HTTP client and weighted scoring algorithm. |
+
+## Skills
+
+- SQL, MySQL, SQLite, relational database design and data modeling
+- Python, Flask, FastAPI, C++ and Java (coursework and projects)
+- Git and GitHub, unit testing, technical documentation and troubleshooting
+
+I'm looking for entry-level data engineering, data analyst, and software engineering opportunities.
+
+[LinkedIn](https://www.linkedin.com/in/brooke-lambert-b8b681280/) · blambert06@yahoo.com
